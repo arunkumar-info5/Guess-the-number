@@ -1,0 +1,97 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: #F8FAFC;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.heading>h2 {
+    color: #181F25;
+}
+
+.heading>p {
+    color: #6F8EAE;
+}
+
+.user_input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+#guess_number {
+    text-align: center;
+    width: 100%;
+    padding: 12px 0;
+    border: 1px solid #D4D7DD;
+    border-radius: 5px;
+    outline: none;
+
+}
+
+.submit_button {
+    background-color: #137FEC;
+    color: white;
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    /* outline: none; */
+    border: none;
+    font-weight: bolder;
+    font-size: 15px;
+}
+
+#start_button {
+    background-color: #df4508;
+    text-align: center;
+    color: white;
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    font-weight: bolder;
+    font-size: 15px;
+}
+
+.message {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
